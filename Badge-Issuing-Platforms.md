@@ -3,14 +3,13 @@ _This wiki page was written by the Badge Alliance and is licensed CC-By-SA_
 From the beginning of the badges work, we designed the Open Badges Infrastructure to encourage and support development throughout the community. This architecture means that many open badges partners have offered to help support you and your organization.
 <p>As the badging work has grown, we have encouraged our badge issuing community to curate this list of platforms: <a href="http://bit.ly/platform-chart">http://bit.ly/platform-chart</a>. Below is a list detailing some of the platforms available to support your badge system development and deploymf</p>
 
-<div style="width:40%;float:left;><ol class="toc_list"><li><a href="#Acclaim"> Acclaim</a></li><li><a href="#Badgecraft"> Badgecraft</a></li><li><a href="#Badge_List"> Badge List</a></li><li><a href="#BadgeOS"> BadgeOS</a></li><li><a href="#BadgeSafe_for_Canvas_LMS">
+<ol class="toc_list"><li><a href="#Acclaim"> Acclaim</a></li><li><a href="#Badgecraft"> Badgecraft</a></li><li><a href="#Badge_List"> Badge List</a></li><li><a href="#BadgeOS"> BadgeOS</a></li><li><a href="#BadgeSafe_for_Canvas_LMS">
  BadgeSafe™ for Canvas LMS</a></li><li><a href="#Badgr">
  Badgr</a></li><li><a href="#Bestr">
  Bestr</a></li><li><a href="#Canvabadges">
  Canvabadges</a></li><li><a href="#Credly">
  Credly</a></li><li><a href="#ForAllRubrics">
- ForAllRubrics</a></li><li><a href="#Makewaves"></div>
-<div style="width:40%;float:left;>
+ ForAllRubrics</a></li><li><a href="#Makewaves">
  Makewaves</a></li><li><a href="#NOCTI_and_Nocti_Business_Solutions_NBS">
  NOCTI and Nocti Business Solutions (NBS)</a></li><li><a href="#Open_Badge_Factory">
  Open Badge Factory</a></li><li><a href="#Peer_2_Peer_University_P2PU">
@@ -18,7 +17,7 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
  ProExam Vault</a></li><li><a href="#RedCritter">
  RedCritter</a></li><li><a href="#Remix_Learning">
  Remix Learning</a></li><li><a href="#Youtopia">
- Youtopia</a></li></ul></div>
+ Youtopia</a></li></ul>
 <h2><span id="Acclaim">Acclaim</span></h2>
 <p><strong>Overview:</strong></p>
 <p><a href="http://youracclaim.com">Acclaim</a> partners with recognized brands to issue badges employers value.</p>
