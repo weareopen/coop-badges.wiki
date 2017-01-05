@@ -1,4 +1,4 @@
-_This wiki page was written by the Badge Alliance and is licensed CC-By-SA_
+_This wiki page was originally created by the Badge Alliance under a Creative Commons BY-SA license. Updates by We Are Open Co-op fall under the same license_
 
 From the beginning of the badges work, we designed the Open Badges Infrastructure to encourage and support development throughout the community. This architecture means that many open badges partners have offered to help support you and your organization.
 <p>As the badging work has grown, we have encouraged our badge issuing community to curate this list of platforms: <a href="http://bit.ly/platform-chart">http://bit.ly/platform-chart</a>. Below is a list detailing some of the platforms available to support your badge system development and deployment.</p>
@@ -21,6 +21,7 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
  Makewaves</a></li>
 <li><a href="#NOCTI_and_Nocti_Business_Solutions_NBS">
  NOCTI and Nocti Business Solutions (NBS)</a></li>
+<li><a href"#Open_Badge_Academy">Open Badge Academy</a></li>
 <li><a href="#Open_Badge_Factory">
  Open Badge Factory</a></li>
 <li><a href="#Peer_2_Peer_University_P2PU">
@@ -201,6 +202,10 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
 <li>During the piloting phase (until December 2014), all features are free of charge. After this time, there will be a free option as well as two level of paid services available.</li>
 </ul>
 <p><strong>Contact: </strong><a href="mailto:eric.rousselle@discendum.com">Eric Rousselle</a>, <em>CEO, Discendum Inc.</em></p>
+<h2><span id="Open_Badge_Academy">Open Badge Academy</span></h2>
+<p><strong>Overview:</strong></p>
+<p><a href="https://openbadgeacademy.com">Open Badge Factory (OBF)</a> details coming soon!</p>
+
 <h2><span id="Peer_2_Peer_University_P2PU">Peer 2 Peer University (P2PU)</span></h2>
 <p><strong>Overview:</strong></p>
 <p><a href="http://badges.p2pu.org/">P2PU Badges</a> are free, open, and community-driven. Our community features Badges from Mozilla, Wikimedia, Creative Commons and the National Writing Project.</p>
