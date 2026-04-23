@@ -5,7 +5,7 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
 
 <ol class="toc_list">
 <li><a href="#Acclaim">Acclaim</a></li>
-<li><a href="#Badgecraft">Badgecraft</a></li>
+<li><a href="#Awero">Awero (formerly Badgecraft)</a></li>
 <li><a href="#Badge_List">Badge List</a></li><li><a href="#BadgeOS"> BadgeOS</a></li>
 <li><a href="#BadgeSafe_for_Canvas_LMS">BadgeSafe™ for Canvas LMS</a></li>
 <li><a href="#BadgeUp">BadgeUp</a></li>
@@ -47,9 +47,9 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
 <li>See how it works <a href="http://support.youracclaim.com">here</a> and sign up <a href="https://www.youracclaim.com/users/sign_up">here</a>.</li>
 </ul>
 <p><strong>Contact: </strong> <a href="mailto:clarke.porter@pearson.com">Clark Porter</a>, <em>Vice President, Pearson VUE</em></p>
-<h2><span id="Badgecraft">Badgecraft</span></h2>
+<h2><span id="Awero">Awero (formerly Badgecraft)</span></h2>
 <p><strong>Overview:</strong></p>
-<p><a href="https://www.badgecraft.eu/">Badgecraft</a> offers a multilingual platform to manage any achievements using Open Badges.</p>
+<p><a href="https://awero.org">Awero</a> offers a multilingual platform to manage any achievements using Open Badges.</p>
 <p><strong>Details:</strong></p>
 <ul>
 <li>Learning providers can easily set up their badge projects, create and issue Open Badges, assign roles to users (e.g. owner, manager).</li>
@@ -58,7 +58,7 @@ From the beginning of the badges work, we designed the Open Badges Infrastructur
 <li>Trusted partners are constantly adding new languages with the help of integrated translation tools.</li>
 <li>Features of the platform are developed in close cooperation with learners, learning providers and employers.</li>
 </ul>
-<p><strong>Contact: </strong> <a href="mailto:nerijus@badgecraft.eu">Nerijus Kriauciunas</a>, CEO &amp; Co-Founder</p>
+<p><strong>Contact: </strong> <a href="info@awero.org">info@awero.org</a></p>
 <h2><span id="Badge_List">Badge List</span></h2>
 <p><strong>Overview:</strong></p>
 <p><a href="http://badgelist.com">Badge List</a> helps you collect and validate learning evidence and award Mozilla Open Badges to your learners, all without setting up servers or software.</p>
